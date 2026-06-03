@@ -1,12 +1,12 @@
 {
   "HomePage": {
-    "SearchInput": "input[name='search-bar-input']",
+    "SearchInput": "input[aria-label='Buscar por producto, categoría y más...']",
     "SearchButton": "button[aria-label='Buscar']",
-    "HamburgerMenu": "button[aria-label='Menú']",
+    "HamburgerMenu": "button[aria-label='Menu']",
     "MenuCategoryLink": "role=link[name=/^{category}$/i]",
-    "SearchResultsGrid": "section[data-testid='product-grid'] li",
+    "SearchResultsGrid": "a[href*='/tienda/pdp']",
     "SearchResultsTitle": "h1, h2:has-text('resultados')",
-    "Logo": "a[aria-label='Liverpool']",
+    "Logo": "a[data-testid$='-header-logo-link']",
     "CookieAcceptButton": "button:has-text('Aceptar')"
   }
 }

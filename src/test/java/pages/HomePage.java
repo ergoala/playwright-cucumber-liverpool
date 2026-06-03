@@ -24,8 +24,12 @@ public class HomePage {
     }
 
     public HomePage searchProduct(String term) {
-        he.fillWebElement(BLOCK, "SearchInput", term);
-        he.pressKey(BLOCK, "SearchInput", "Enter");
+        com.microsoft.playwright.Locator input = he.locator(BLOCK, "SearchInput").first();
+        input.click();
+        input.pressSequentially(term, new com.microsoft.playwright.Locator.PressSequentiallyOptions().setDelay(40));
+        input.press("Enter");
+        BrowserDriver.page.waitForURL("**/tienda?s=*",
+                new com.microsoft.playwright.Page.WaitForURLOptions().setTimeout(30000));
         return this;
     }
 
@@ -41,7 +45,9 @@ public class HomePage {
     }
 
     public int resultsCount() {
-        return he.countElements(BLOCK, "SearchResultsGrid");
+        com.microsoft.playwright.Locator results = he.locator(BLOCK, "SearchResultsGrid");
+        results.first().waitFor(new com.microsoft.playwright.Locator.WaitForOptions().setTimeout(30000));
+        return results.count();
     }
 
     public HomePage validateLogoVisible() {
