@@ -1,0 +1,16 @@
+# Maven build output
+target/
+
+# Cucumber generated report (regenerated each run)
+cucumber.json
+
+# IDE
+.idea/
+*.iml
+
+# Claude Code local settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

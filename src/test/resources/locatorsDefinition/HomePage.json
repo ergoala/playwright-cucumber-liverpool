@@ -1,0 +1,12 @@
+{
+  "HomePage": {
+    "SearchInput": "input[name='search-bar-input']",
+    "SearchButton": "button[aria-label='Buscar']",
+    "HamburgerMenu": "button[aria-label='Menú']",
+    "MenuCategoryLink": "role=link[name=/^{category}$/i]",
+    "SearchResultsGrid": "section[data-testid='product-grid'] li",
+    "SearchResultsTitle": "h1, h2:has-text('resultados')",
+    "Logo": "a[aria-label='Liverpool']",
+    "CookieAcceptButton": "button:has-text('Aceptar')"
+  }
+}
